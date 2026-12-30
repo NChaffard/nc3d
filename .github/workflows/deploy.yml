@@ -2,7 +2,7 @@ name: Build et déploiement Astro
 
 on:
   push:
-    branches: [main]
+    branches: [master]
 
 jobs:
   deploy:
@@ -28,4 +28,4 @@ jobs:
           protocol: ftps
           port: 21
           local-dir: ./dist/
-          server-dir: /sites/nc-3d.fr
+          server-dir: /
