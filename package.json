@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^6.0.3",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.2.0",
     "astro": "^6.4.6",
     "tailwindcss": "^4.2.0"
